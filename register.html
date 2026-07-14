@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>registration</title>
+        <style>
+            *{
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                list-style-type: none;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Registration</h1>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="/">
+                            <b>HOME</b>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="about.html">
+                            <b>ABOUT STARS</b>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="register.html">
+                            <b>RESGISTRATION</b>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <h3>«We hope that you know what to do. If not, call emergency services.» &#128110;</h3>
+            <form action="" required>
+                <label for="login">login: </label>
+                <input type="text" id="login" placeholder="type your login">
+                <br><br>
+                <label for="name">name: </label>
+                <input type="text" id="name" placeholder="type your name">
+                <br><br>
+
+                <label for="email">email: </label>
+                <input type="email" id="email" placeholder="type your email">
+                <br><br>
+
+                <label for="pass">password: </label>
+                <input type="password" id="pass" placeholder="type password here">
+                <br><br>
+
+                <label for="re_pass">re-password: </label>
+                <input type="password" id="re_pass" placeholder="type same password">
+                <br><br>
+
+                <label for="male">male</label>
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="female">female</label>
+                <input type="radio" name="gender" id="female" value="female">
+                <br><br>
+
+                <label for="genre">genre:</label>
+                <select name="music_genres" id="genre">
+                    <option value="" disabled selected>choose your favorite genre</option>
+                    <option value="pop">Pop &#127908;</option>
+                    <option value="hip_hop">Hip-Hop &#128254;</option>
+                    <option value="rock">Rock &#127928;</option>
+                    <option value="jazz">Jazz &#127927;</option>
+                    <option value="country">Country &#127929;</option>
+                </select><br><br>
+                <label for="text">just type what you want: </label><br><br>
+                <textarea id="text">here...</textarea>
+                <br><br>
+                <button type="submit">Registration</button>
+            </form>
+        </header>
+        <footer>
+            <p>© 2026 lazyCompany. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
